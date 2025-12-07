@@ -1,116 +1,143 @@
-<h1 align="center">Hi, I'm YOUR_NAME</h1>
-<h3 align="center">AI Engineer · Machine Learning · LLMs · MLOps</h3>
+<h1 align="center">Hi, I'm M Jawad ur Rehman</h1>
+<h3 align="center">AI Engineer · LLMs · RAG & Agents · CS @ UCP</h3>
 
 <p align="center">
-  <a href="https://YOUR_WEBSITE">Website</a> •
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a> •
-  <a href="mailto:YOUR_EMAIL">Email</a> •
-  <a href="https://twitter.com/YOUR_TWITTER">Twitter</a>
+  <a href="mailto:aibymjr@gmail.com">Email</a> •
+  <a href="https://linkedin.com/in/aibymjr">LinkedIn</a> •
+  <a href="https://github.com/aibymjr">GitHub</a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aibymjr&color=blueviolet&style=flat-square" alt="profile views" />
 </p>
 
 ---
 
-## About me
+## About
 
-- AI Engineer focused on building **production-grade ML and LLM systems**
-- Interested in: DOMAIN_INTERESTS (e.g., generative AI, multimodal models, recommender systems, NLP, computer vision)
-- Currently working on: WHAT_YOU_ARE_BUILDING (e.g., RAG systems, fine-tuning domain-specific LLMs, scalable inference)
-- Strengths: YOUR_STRENGTHS (e.g., taking models from notebooks to production, optimizing latency and cost, experiment design)
-- Open to collaborating on: COLLAB_TOPICS (e.g., open-source LLM tooling, MLOps frameworks, applied research)
-
----
-
-## Tech stack
-
-- **Languages:** Python, SQL, Bash, (add/remove: TypeScript, C++, Rust, etc.)
-- **ML / Deep Learning:** PyTorch, TensorFlow/Keras, scikit-learn, XGBoost, LightGBM, NumPy, Pandas
-- **LLMs / Generative AI:** Hugging Face Transformers, LangChain / LlamaIndex, OpenAI / Anthropic APIs, RAG, fine-tuning, evaluation
-- **MLOps:** MLflow, Weights & Biases, DVC, Kubeflow, Feast, feature stores, experiment tracking
-- **Data & Pipelines:** Apache Airflow, Kafka, Spark, dbt, data warehouses (BigQuery, Snowflake, Redshift)
-- **Cloud & Infra:** AWS / GCP / Azure, Docker, Kubernetes, Terraform, CI/CD (GitHub Actions, GitLab CI, etc.)
-- **Practices:** Model monitoring, drift detection, AB testing, prompt engineering, benchmarking
-
-_(Customize this so it reflects what you actually use. Depth beats a long list.)_
+- AI Engineer & founder of **AI by MJT**, building LLM systems, RAG pipelines, and agentic workflows.
+- CS student at **University of Central Punjab** (CGPA **3.77 / 4.0**).
+- Currently working as an **AI/ML Intern** (DeveloperHub Corporation®, CodeAlpha) on LLM automation, chatbots, and CV.
+- I like taking ideas from **paper → prototype → usable tool**, especially in Generative AI and modern Transformer architectures.
+- Winner – **Ripha Tech Speed Programming Competition**.
 
 ---
 
-## Selected projects
+## 🔭 What I’m building right now
 
-Here are a few projects that represent the kind of AI work I do:
-
-- [PROJECT_1_NAME](PROJECT_1_LINK)  
-  Short one-line summary of what it does and why it matters.  
-  Tech: `PyTorch`, `Transformers`, `LangChain`, `PostgreSQL`, `Docker`
-
-- [PROJECT_2_NAME](PROJECT_2_LINK)  
-  Focus on impact: performance gain, latency reduction, cost savings, or user value.  
-  Tech: `TensorFlow`, `TFX`, `MLflow`, `Kubernetes`, `GCP`
-
-- [PROJECT_3_NAME](PROJECT_3_LINK)  
-  Mention anything interesting: novel architecture, clever data pipeline, evaluation framework.  
-  Tech: `scikit-learn`, `Airflow`, `AWS`, `SageMaker`
-
-If you want, you can pin these repos on your profile so they appear under “Pinned”.
+- A **GPT-like LLM from scratch** in PyTorch (tokenizer, attention, sampling, training loop).
+- **RAG chatbots** using LangChain, ChromaDB, and local Phi models via Ollama.
+- **Agentic workflows** with LangGraph + AgentOps for multi-step tool use and routing.
+- Small educational repos + examples to help students get into GenAI.
 
 ---
 
-## How I work
+## 🚀 Featured projects
 
-- I care about **end-to-end systems**: from data to deployed model to monitoring and feedback loops.
-- I value **readable, well-tested code** over quick hacks, especially for production ML.
-- I like **measurable outcomes**: model performance, latency, reliability, and business impact.
-- I enjoy **collaborating with product and data teams** to turn ideas into shipped features.
+> These are the repos that best represent the kind of AI work I do.
+
+- **[LLM-From-Scratch](https://github.com/aibymjr/LLM-From-Scratch)**  
+  GPT-style Transformer implemented from scratch in PyTorch.  
+  - Custom tokenizer, positional encodings, multi-head attention.  
+  - Autoregressive decoding and sampling (top‑k, temperature).  
+
+- **RAG Chatbot with LangChain + Ollama Phi**  
+  Retrieval-augmented chatbot over custom knowledge bases.  
+  - ChromaDB for dense retrieval, embeddings-based search.  
+  - Local inference with Phi via Ollama + Streamlit UI.  
+
+- **GenApp Tool Agent & Trending Agent**  
+  Agentic workflows to generate and refine app ideas.  
+  - Built with **LangGraph** (routing, memory, tool calling).  
+  - Observability and debugging with **AgentOps**.  
+
+- **Micrograd-style Autograd Engine**  
+  Minimal deep-learning core built from scratch in Python.  
+  - Computational graph + backprop implementation.  
+  - Used to train small MLPs and understand DL internals.
+
+> I keep improving these, so check back for updates or new branches.
 
 ---
 
-## Learning and interests
+## 🧠 Tech stack
 
-- Currently exploring: WHAT_YOU_ARE_LEARNING (e.g., retrieval-augmented generation at scale, agents, multimodal models)
-- Recent focus: e.g., optimizing LLM inference (quantization, caching, batching)
-- Next up on my list: e.g., distributed training, evaluation for complex LLM use cases, safety/guardrails
+**Languages**  
+`Python` · `C++` · `SQL`
+
+**ML / DL**  
+`PyTorch` · `NumPy` · Transformers · Attention mechanisms · CNNs · RNNs · training loops · autograd
+
+**LLM / GenAI**  
+`LangChain` · `LangGraph` · `FAISS` / `ChromaDB` · `OpenAI API` · `Ollama` · RAG · agents · evaluation
+
+**Tools & Infra**  
+`Docker` · `Git` · `Linux` · `Streamlit`
 
 ---
 
-## Writing & talks (optional)
+## 📚 Learning & interests
 
-- [TITLE_OR_TOPIC_1](LINK_1) – short description (e.g., “how we built an LLM-powered support assistant”)
-- [TITLE_OR_TOPIC_2](LINK_2) – short description
-- [TITLE_OR_TOPIC_3](LINK_3) – short description
+- Scaling **RAG** and **agentic systems** (retrieval quality, orchestration, evaluation).
+- Optimizing **LLM inference**: quantization, caching, batching.
+- Better **MLOps for GenAI**: observability (LangSmith / AgentOps), experiment tracking, reproducible pipelines.
+- Multimodal models & CV (e.g., combining YOLO-style detection with LLMs).
 
 ---
 
-## GitHub stats (optional)
-
-You can remove this section if you prefer a cleaner look, or keep it for some visual context.
+## 📊 GitHub overview
 
 <div align="center">
 
   <img 
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true" 
-    alt="YOUR_GITHUB_USERNAME GitHub stats" 
-    height="160"
-  />
-
-  <img 
-    src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true" 
-    alt="YOUR_GITHUB_USERNAME GitHub streak" 
+    src="https://github-readme-streak-stats.herokuapp.com/?user=aibymjr&theme=transparent&hide_border=true" 
+    alt="M Jawad ur Rehman GitHub streak" 
     height="160"
   />
 
 </div>
 
+<details>
+  <summary>Show language breakdown & pinned repos</summary>
+  <br>
+
+  <div align="center">
+    <img 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=aibymjr&layout=compact&theme=transparent&hide_border=true" 
+      alt="Top languages" 
+      height="150"
+    />
+  </div>
+
+  <br>
+
+  <!-- Replace repo names with the ones you want to highlight -->
+  <div align="center">
+    <a href="https://github.com/mjubyrr/LLM-From-Scratch">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=aibymjr&repo=LLM-From-Scratch&theme=transparent" alt="LLM-From-Scratch" />
+    </a>
+    <a href="https://github.com/mjubyrr/rag-chatbot-phi">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=aibymjr&repo=rag-chatbot-phi&theme=transparent" alt="RAG Chatbot" />
+    </a>
+    <a href="https://github.com/mjubyrr/genapp-tool-agent">
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=aibymjr&repo=genapp-tool-agent&theme=transparent" alt="GenApp Tool Agent" />
+    </a>
+  </div>
+
+</details>
+
 ---
 
-## Get in touch
+## 🤝 Contact
 
-If you are working on:
+If you’re working on:
 
-- Production LLM systems (RAG, agents, evaluation, optimization)
-- MLOps platforms and tooling
-- Applied ML in DOMAIN (e.g., fintech, health, e-commerce, productivity tools)
+- LLM systems (RAG, agents, evaluation, optimization)
+- GenAI products & tooling
+- Applied ML in education, productivity, or developer tools
 
-feel free to reach out:
+reach out:
 
-- Email: YOUR_EMAIL  
-- LinkedIn: https://www.linkedin.com/in/YOUR_LINKEDIN  
-- Website / portfolio: https://YOUR_WEBSITE
+- **Email:** aibymjr@gmail.com  
+- **LinkedIn:** https://linkedin.com/in/aibymjr  
+- **GitHub:** https://github.com/aibymjr
