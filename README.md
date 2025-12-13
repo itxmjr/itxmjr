@@ -1,143 +1,175 @@
 <h1 align="center">Hi, I'm M Jawad ur Rehman</h1>
-<h3 align="center">AI Engineer · LLMs · RAG & Agents · CS @ UCP</h3>
+<h3 align="center">AI Engineer · LLMs · RAG & AI Agents · CS @ UCP</h3>
 
 <p align="center">
-  <a href="mailto:aibymjr@gmail.com">Email</a> •
-  <a href="https://linkedin.com/in/aibymjr">LinkedIn</a> •
-  <a href="https://github.com/aibymjr">GitHub</a>
+  <a href="mailto:itxmjr@gmail.com">Email</a> •
+  <a href="https://linkedin.com/in/itxmjr">LinkedIn</a> •
+  <a href="https://github.com/itxmjr">GitHub</a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aibymjr&color=blueviolet&style=flat-square" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=itxmjr&color=blueviolet&style=flat-square" alt="profile views" />
 </p>
 
 ---
 
-## About
+### 👋 Welcome
 
-- AI Engineer & founder of **AI by MJT**, building LLM systems, RAG pipelines, and agentic workflows.
-- CS student at **University of Central Punjab** (CGPA **3.77 / 4.0**).
-- Currently working as an **AI/ML Intern** (DeveloperHub Corporation®, CodeAlpha) on LLM automation, chatbots, and CV.
-- I like taking ideas from **paper → prototype → usable tool**, especially in Generative AI and modern Transformer architectures.
-- Winner – **Ripha Tech Speed Programming Competition**.
+Welcome to my corner of the AI world! I’m Jawad, an AI Engineer and CS student who loves taking ideas from **paper → prototype → real, usable tools**.
+
+I see programming as a way to **build intelligent systems**—LLMs, RAG pipelines, and agents—that actually help people, not just live in notebooks.
 
 ---
 
-## 🔭 What I’m building right now
+## 🌟 About Me
 
-- A **GPT-like LLM from scratch** in PyTorch (tokenizer, attention, sampling, training loop).
-- **RAG chatbots** using LangChain, ChromaDB, and local Phi models via Ollama.
-- **Agentic workflows** with LangGraph + AgentOps for multi-step tool use and routing.
-- Small educational repos + examples to help students get into GenAI.
+- **AI Engineer & Founder of _AI by MJR_**  
+  Building LLM systems, RAG pipelines, and agentic workflows that go from concept to production.
 
----
+- **CS @ University of Central Punjab**  
+  CGPA **3.77 / 4.0** with strong foundations in algorithms, systems, and machine learning.
 
-## 🚀 Featured projects
+- **Industry Experience**  
+  Currently working as an **AI/ML Intern** (DeveloperHub Corporation®, CodeAlpha) on:
+  - LLM automation
+  - Chatbots & conversational AI
+  - Computer vision & applied ML
 
-> These are the repos that best represent the kind of AI work I do.
+- **Competitive Programming & Problem Solving**  
+  Winner – **Riphah RC3 Speed Programming Competition**.
 
-- **[LLM-From-Scratch](https://github.com/aibymjr/LLM-From-Scratch)**  
-  GPT-style Transformer implemented from scratch in PyTorch.  
-  - Custom tokenizer, positional encodings, multi-head attention.  
-  - Autoregressive decoding and sampling (top‑k, temperature).  
-
-- **RAG Chatbot with LangChain + Ollama Phi**  
-  Retrieval-augmented chatbot over custom knowledge bases.  
-  - ChromaDB for dense retrieval, embeddings-based search.  
-  - Local inference with Phi via Ollama + Streamlit UI.  
-
-- **GenApp Tool Agent & Trending Agent**  
-  Agentic workflows to generate and refine app ideas.  
-  - Built with **LangGraph** (routing, memory, tool calling).  
-  - Observability and debugging with **AgentOps**.  
-
-- **Micrograd-style Autograd Engine**  
-  Minimal deep-learning core built from scratch in Python.  
-  - Computational graph + backprop implementation.  
-  - Used to train small MLPs and understand DL internals.
-
-> I keep improving these, so check back for updates or new branches.
+- **Self-Learner**  
+  Constantly exploring modern Transformer architectures, agentic AI patterns, and better ways to evaluate & ship GenAI systems.
 
 ---
 
-## 🧠 Tech stack
+## 🔭 What I’m Building Right Now
+
+- 🧠 A **GPT-like LLM from scratch** in PyTorch  
+  Tokenizer, attention, sampling, training loop, and training utilities.  
+  **Progress:** ![LLM Progress](https://img.shields.io/badge/Progress-50%25-yellow)
+
+- 💬 **RAG chatbots** (LangChain + ChromaDB + local Phi via Ollama)  
+  Document Q&A over custom knowledge bases, with clean retrieval pipelines.  
+  **Progress:** ![RAG Progress](https://img.shields.io/badge/Progress-70%25-brightgreen)
+
+- 🤖 **Agentic workflows** with LangGraph + AgentOps  
+  Multi-step tool use, routing, and observability for production-grade agents.  
+  **Progress:** ![Agents Progress](https://img.shields.io/badge/Progress-40%25-orange)
+
+- 🎓 **Educational repos & examples**  
+  Simple, well-documented projects to help students get into GenAI & LLM engineering.  
+  **Progress:** ![Edu Progress](https://img.shields.io/badge/Progress-30%25-lightgrey)
+
+---
+
+## 💻 Tech Stack
 
 **Languages**  
 `Python` · `C++` · `SQL`
 
 **ML / DL**  
-`PyTorch` · `NumPy` · Transformers · Attention mechanisms · CNNs · RNNs · training loops · autograd
+`PyTorch` · `NumPy` · `Transformers` · `Attention Mechanisms` · `CNNs` · `RNNs` · `Training Loops` · `Autograd`
 
 **LLM / GenAI**  
-`LangChain` · `LangGraph` · `FAISS` / `ChromaDB` · `OpenAI API` · `Ollama` · RAG · agents · evaluation
+`LangChain` · `LangGraph` · `FAISS` · `ChromaDB` · `OpenAI API` · `Ollama` · `RAG` · `Agents` · `Evaluation`
+
+**Backend & Apps**  
+`FastAPI` · `Streamlit` · `Flutter`
 
 **Tools & Infra**  
-`Docker` · `Git` · `Linux` · `Streamlit`
+`Docker` · `Git` · `Linux`
 
 ---
 
-## 📚 Learning & interests
+## 🔧 Selected Projects
 
-- Scaling **RAG** and **agentic systems** (retrieval quality, orchestration, evaluation).
-- Optimizing **LLM inference**: quantization, caching, batching.
-- Better **MLOps for GenAI**: observability (LangSmith / AgentOps), experiment tracking, reproducible pipelines.
-- Multimodal models & CV (e.g., combining YOLO-style detection with LLMs).
+Here are some projects that represent the kind of AI work I like doing:
+
+- **[LLM-From-Scratch](https://github.com/itxmjr/LLM-From-Scratch)**  
+  GPT-style Transformer implemented from scratch in PyTorch.  
+  - Custom tokenizer, positional encodings, multi-head attention  
+  - Autoregressive decoding and sampling (top‑k, temperature)
+
+- **RAG Chatbot with LangChain + Ollama Phi**  
+  Retrieval-augmented chatbot over custom knowledge bases.  
+  - ChromaDB for dense retrieval & embeddings-based search  
+  - Local inference with Phi via Ollama + Streamlit UI
+
+- **GenApp Tool Agent & Trending Agent**  
+  Agentic workflows to generate and refine app ideas.  
+  - Built with **LangGraph** (routing, memory, tool-calling)  
+  - Observability and debugging with **AgentOps**
+
+- **Micrograd-style Autograd Engine**  
+  Minimal deep-learning core built from scratch in Python.  
+  - Computational graph & backprop implementation  
+  - Used to train small MLPs and understand DL internals
+
+> I keep improving these, so check back for updates, new branches, and more agents / RAG examples.
 
 ---
 
-## 📊 GitHub overview
+## 🎯 Current Focus & Goals
+
+- Scaling **RAG** and **agentic systems** (retrieval quality, orchestration, evaluation)
+- Optimizing **LLM inference**: quantization, caching, batching
+- Better **MLOps for GenAI**: observability (LangSmith / AgentOps), experiment tracking, reproducible pipelines
+- Connecting **LLM backends** with clean frontends (Streamlit, Flutter, etc.)
+
+---
+
+## 📚 Learning & Exploration
+
+- Going deeper into:
+  - Transformer internals & training stability  
+  - Retrieval strategies for long-context and enterprise RAG  
+  - Patterns for robust, tool-using agents
+
+I like turning what I learn into **small, focused repos**—so others can follow the same path into AI engineering.
+
+---
+
+## 🎉 Fun Facts
+
+- I enjoy turning complex AI concepts into **simple, practical code** that others can learn from.
+- I love hackathons, fast prototyping, and building in public under **AI by MJR**.
+- I see every bug as a hint that there’s something new to understand.
+
+---
+
+## 📊 GitHub Overview
 
 <div align="center">
 
   <img 
-    src="https://github-readme-streak-stats.herokuapp.com/?user=aibymjr&theme=transparent&hide_border=true" 
+    src="https://github-readme-streak-stats.herokuapp.com/?user=itxmjr&theme=transparent&hide_border=true" 
     alt="M Jawad ur Rehman GitHub streak" 
     height="160"
   />
 
 </div>
 
-<details>
-  <summary>Show language breakdown & pinned repos</summary>
-  <br>
-
-  <div align="center">
-    <img 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=aibymjr&layout=compact&theme=transparent&hide_border=true" 
-      alt="Top languages" 
-      height="150"
-    />
-  </div>
-
-  <br>
-
-  <!-- Replace repo names with the ones you want to highlight -->
-  <div align="center">
-    <a href="https://github.com/mjubyrr/LLM-From-Scratch">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=aibymjr&repo=LLM-From-Scratch&theme=transparent" alt="LLM-From-Scratch" />
-    </a>
-    <a href="https://github.com/mjubyrr/rag-chatbot-phi">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=aibymjr&repo=rag-chatbot-phi&theme=transparent" alt="RAG Chatbot" />
-    </a>
-    <a href="https://github.com/mjubyrr/genapp-tool-agent">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=aibymjr&repo=genapp-tool-agent&theme=transparent" alt="GenApp Tool Agent" />
-    </a>
-  </div>
-
-</details>
-
 ---
 
-## 🤝 Contact
+## 🤝 Let’s Connect
 
 If you’re working on:
 
-- LLM systems (RAG, agents, evaluation, optimization)
-- GenAI products & tooling
-- Applied ML in education, productivity, or developer tools
+- LLM systems (RAG, agents, evaluation, optimization)  
+- GenAI products & tooling  
+- Applied ML in education, productivity, or developer tools  
 
-reach out:
+I’d love to connect or collaborate.
 
-- **Email:** aibymjr@gmail.com  
-- **LinkedIn:** https://linkedin.com/in/aibymjr  
-- **GitHub:** https://github.com/aibymjr
+<p align="center">
+  <a href="mailto:itxmjr@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/itxmjr">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/itxmjr">
+    <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
+  </a>
+</p>
