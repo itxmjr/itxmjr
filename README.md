@@ -1,166 +1,210 @@
-<h1 align="center">Hi, I'm M Jawad ur Rehman</h1>
-<h3 align="center">AI Engineer · LLMs · RAG & AI Agents · CS @ UCP</h3>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10B981,35:06B6D4,70:6366F1,100:EC4899&height=4" width="100%" alt="" />
+
+<br/>
+
+<h1>M Jawad ur Rehman</h1>
+
+<p align="center">
+  <a href="https://github.com/itxmjr">
+    <img src="https://raw.githubusercontent.com/itxmjr/itxmjr/main/assets/typing-gradient.svg" alt="Applied AI Engineer · LLMs, RAG &amp; AI Agents" />
+  </a>
+</p>
 
 <p align="center">
   <a href="mailto:itxmjr@gmail.com">Email</a> •
   <a href="https://linkedin.com/in/itxmjr">LinkedIn</a> •
-  <a href="https://github.com/itxmjr">GitHub</a>
+  <a href="https://github.com/itxmjr">GitHub</a> •
+  <a href="https://mjawad.tech">Portfolio</a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=itxmjr&color=blueviolet&style=flat-square" alt="profile views" />
 </p>
 
----
-
-### 👋 Welcome
-
-Welcome to my corner of the AI world! I’m Jawad, an AI Engineer and CS student who loves taking ideas from **paper → prototype → real, usable tools**.
-
-I see programming as a way to **build intelligent systems**—LLMs, RAG pipelines, and agents—that actually help people, not just live in notebooks.
-
----
-
-## 🌟 About Me
-
-- **AI Engineer & Founder of _AI by MJR_**  
-  Building LLM systems, RAG pipelines, and agentic workflows that go from concept to production.
-
-- **CS @ University of Central Punjab**  
-  CGPA **3.77 / 4.0** with strong foundations in algorithms, systems, and machine learning.
-
-- **Industry Experience**  
-  Currently working as an **AI/ML Intern** (DeveloperHub Corporation®, CodeAlpha) on:
-  - LLM automation
-  - Chatbots & conversational AI
-  - Computer vision & applied ML
-
-- **Competitive Programming & Problem Solving**  
-  Winner – **Riphah RC3 Speed Programming Competition**.
-
-- **Self-Learner**  
-  Constantly exploring modern Transformer architectures, agentic AI patterns, and better ways to evaluate & ship GenAI systems.
-
----
-
-## 🔭 What I’m Building Right Now
-
-- 🧠 A **GPT-like LLM from scratch** in PyTorch  
-  Tokenizer, attention, sampling, training loop, and training utilities.  
-  **Progress:** ![LLM Progress](https://img.shields.io/badge/Progress-50%25-yellow)
-
-- 💬 **RAG chatbots** (LangChain + ChromaDB + local Phi via Ollama)  
-  Document Q&A over custom knowledge bases, with clean retrieval pipelines.  
-  **Progress:** ![RAG Progress](https://img.shields.io/badge/Progress-70%25-brightgreen)
-
-- 🤖 **Agentic workflows** with LangGraph + AgentOps  
-  Multi-step tool use, routing, and observability for production-grade agents.  
-  **Progress:** ![Agents Progress](https://img.shields.io/badge/Progress-40%25-orange)
-
-- 🎓 **Educational repos & examples**  
-  Simple, well-documented projects to help students get into GenAI & LLM engineering.  
-  **Progress:** ![Edu Progress](https://img.shields.io/badge/Progress-30%25-lightgrey)
-
----
-
-## 💻 Tech Stack
-
-**Languages**  
-`Python` · `C++` · `SQL`
-
-**ML / DL**  
-`PyTorch` · `NumPy` · `Transformers` · `Attention Mechanisms` · `CNNs` · `RNNs` · `Training Loops` · `Autograd`
-
-**LLM / GenAI**  
-`LangChain` · `LangGraph` · `FAISS` · `ChromaDB` · `OpenAI API` · `Ollama` · `RAG` · `Agents` · `Evaluation`
-
-**Backend & Apps**  
-`FastAPI` · `Streamlit` · `Flutter`
-
-**Tools & Infra**  
-`Docker` · `Git` · `Linux`
-
----
-
-## 🔧 Selected Projects
-
-Here are some projects that represent the kind of AI work I like doing:
-
-- **[LLM-From-Scratch](https://github.com/itxmjr/LLM-From-Scratch)**  
-  GPT-style Transformer implemented from scratch in PyTorch.  
-  - Custom tokenizer, positional encodings, multi-head attention  
-  - Autoregressive decoding and sampling (top‑k, temperature)
-
-- **RAG Chatbot with LangChain + Ollama Phi**  
-  Retrieval-augmented chatbot over custom knowledge bases.  
-  - ChromaDB for dense retrieval & embeddings-based search  
-  - Local inference with Phi via Ollama + Streamlit UI
-
-- **GenApp Tool Agent & Trending Agent**  
-  Agentic workflows to generate and refine app ideas.  
-  - Built with **LangGraph** (routing, memory, tool-calling)  
-  - Observability and debugging with **AgentOps**
-
-- **Micrograd-style Autograd Engine**  
-  Minimal deep-learning core built from scratch in Python.  
-  - Computational graph & backprop implementation  
-  - Used to train small MLPs and understand DL internals
-
-> I keep improving these, so check back for updates, new branches, and more agents / RAG examples.
-
----
-
-## 🎯 Current Focus & Goals
-
-- Scaling **RAG** and **agentic systems** (retrieval quality, orchestration, evaluation)
-- Optimizing **LLM inference**: quantization, caching, batching
-- Better **MLOps for GenAI**: observability (LangSmith / AgentOps), experiment tracking, reproducible pipelines
-- Connecting **LLM backends** with clean frontends (Streamlit, Flutter, etc.)
-
----
-
-## 📚 Learning & Exploration
-
-- Going deeper into:
-  - Transformer internals & training stability  
-  - Retrieval strategies for long-context and enterprise RAG  
-  - Patterns for robust, tool-using agents
-
-I like turning what I learn into **small, focused repos**—so others can follow the same path into AI engineering.
-
----
-
-## 🎉 Fun Facts
-
-- I enjoy turning complex AI concepts into **simple, practical code** that others can learn from.
-- I love hackathons, fast prototyping, and building in public under **AI by MJR**.
-- I see every bug as a hint that there’s something new to understand.
-
----
-
-## 📊 GitHub Overview
-
-<div align="center">
-
-  <img 
-    src="https://github-readme-streak-stats.herokuapp.com/?user=itxmjr&theme=transparent&hide_border=true" 
-    alt="M Jawad ur Rehman GitHub streak" 
-    height="160"
-  />
+<p>
+  <a href="#-about-me">About</a> &nbsp;&middot;&nbsp;
+  <a href="#-featured-projects">Projects</a> &nbsp;&middot;&nbsp;
+  <a href="#%EF%B8%8F-technical-ecosystem">Tech Ecosystem</a> &nbsp;&middot;&nbsp;
+  <a href="#-engineering-analytics--telemetry">Analytics</a> &nbsp;&middot;&nbsp;
+  <a href="#%EF%B8%8F-3d-contribution-skyline">3D Skyline</a>
+</p>
 
 </div>
 
 ---
 
+## 👋 About Me
+
+I'm Jawad, an **Applied AI Engineer** and CS student who likes taking ideas from **paper → prototype → real, usable tools**: LLMs, RAG pipelines and agents that actually help people, not just live in notebooks.
+
+- 🎓 **CS @ University of Central Punjab**, CGPA **3.77 / 4.0**
+- 💼 **AI/ML Intern** at DeveloperHub Corporation® and CodeAlpha: LLM automation, chatbots, computer vision and applied ML
+- 🏆 Winner of the **Riphah RC3 Speed Programming Competition**
+- 🦀 I also build fast **Rust terminal tools** for Linux, published on crates.io
+- 🔭 Currently exploring Transformer internals, retrieval strategies for long-context RAG and robust tool-using agents
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F97316,100:EC4899&height=3" width="100%" alt="" />
+      <h3>📦 <a href="https://github.com/itxmjr/LazyPkg">LazyPkg</a></h3>
+      <p>
+        A lazygit-style terminal UI that shows every globally installed CLI tool across <strong>cargo, npm, pnpm, pip, pipx, uv, pacman, AUR, apt, dnf, Homebrew</strong> and <strong>gem</strong> in one place. Find where a tool came from, read its cheatsheet, and export your whole toolchain to restore it on a new machine.
+      </p>
+      <p><code>Rust</code> · <code>Ratatui</code> · <code>TOML</code></p>
+      <p><a href="https://github.com/itxmjr/LazyPkg">Repo</a> · <a href="https://crates.io/crates/lazypkg">crates.io</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:0EA5E9&height=3" width="100%" alt="" />
+      <h3>🧠 <a href="https://github.com/itxmjr/MiniLM">MiniLM</a></h3>
+      <p>
+        A <strong>GPT-style large language model built from scratch</strong> in PyTorch. Step by step from Byte Pair Encoding and data loading to causal and multi-head self-attention, Transformer blocks, pretraining and text generation.
+      </p>
+      <p><code>PyTorch</code> · <code>Python</code> · <code>Jupyter</code></p>
+      <p><a href="https://github.com/itxmjr/MiniLM">Repo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:10B981,100:06B6D4&height=3" width="100%" alt="" />
+      <h3>🏥 <a href="https://github.com/itxmjr/MediCare-AI">MediCare AI</a></h3>
+      <p>
+        <strong>Autonomous clinical intelligence</strong>: an AI assistant that helps with clinical decision support, served through a FastAPI backend with a web interface and deployed as a Docker app on Hugging Face Spaces.
+      </p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>LLMs</code> · <code>Docker</code></p>
+      <p><a href="https://github.com/itxmjr/MediCare-AI">Repo</a> · <a href="https://itxmjr-medicare-ai.hf.space">Live Demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,100:EF4444&height=3" width="100%" alt="" />
+      <h3>🎯 <a href="https://github.com/itxmjr/TrackLive">TrackLive</a></h3>
+      <p>
+        <strong>Real-time object detection and multi-object tracking</strong> from a webcam or video. Detection with YOLO and Faster R-CNN, with persistent IDs from SORT and Deep SORT.
+      </p>
+      <p><code>YOLO</code> · <code>Faster R-CNN</code> · <code>Deep SORT</code> · <code>TypeScript</code></p>
+      <p><a href="https://github.com/itxmjr/TrackLive">Repo</a> · <a href="https://tracklive.vercel.app">Live Demo</a></p>
+    </td>
+  </tr>
+</table>
+
+### 🧩 More Public Work
+
+| AI & ML | Tools & Apps |
+| :-- | :-- |
+| [LocalLang](https://github.com/itxmjr/LocalLang): offline chatbot on local LLMs (Ollama + Phi) | [LazyDot](https://github.com/itxmjr/LazyDot): lazygit-style TUI for dotfiles, GNU Stow compatible |
+| [AskFAQ](https://github.com/itxmjr/AskFAQ): NLP FAQ chatbot with similarity matching | [Voix](https://github.com/itxmjr/Voix): Wayland-native speech-to-text with Whisper |
+| [CareChat](https://github.com/itxmjr/CareChat): LLM assistant for safe symptom and medicine Q&A | [SelfHeal](https://github.com/itxmjr/SelfHeal): AI life orchestrator with dynamic scheduling |
+| [MyMusicGen](https://github.com/itxmjr/MyMusicGen): LSTM that composes original MIDI music | [TechFeed](https://github.com/itxmjr/TechFeed): ranked AI news and dev deals delivered to Discord |
+| [Language-Translator](https://github.com/itxmjr/Language-Translator): translator app with text-to-speech | [ypt](https://github.com/itxmjr/ypt): Cisco Packet Tracer installer for any Linux distro |
+| [Heartistics](https://github.com/itxmjr/Heartistics): heart disease risk classification | [portfolio](https://github.com/itxmjr/portfolio): my site at [mjawad.tech](https://mjawad.tech) |
+| [Stock-Price-Forecast](https://github.com/itxmjr/Stock-Price-Forecast): stock price regression | [dotfiles](https://github.com/itxmjr/dotfiles): my Arch Linux + KDE setup |
+
+**Problem solving:** [LeetCode](https://github.com/itxmjr/LeetCode) · [CodeForces](https://github.com/itxmjr/CodeForces) · [CSES](https://github.com/itxmjr/CSES) · [NeetCode](https://github.com/itxmjr/NeetCode)
+
+---
+
+## 🛠️ Technical Ecosystem
+
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="24%">Domain</th>
+      <th align="left">Technologies &amp; Frameworks</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Languages</strong></td>
+      <td><code>Python</code> · <code>Rust</code> · <code>C++</code> · <code>TypeScript</code> · <code>SQL</code> · <code>Dart</code></td>
+    </tr>
+    <tr>
+      <td><strong>ML / Deep Learning</strong></td>
+      <td><code>PyTorch</code> · <code>Transformers</code> · <code>NumPy</code> · <code>scikit-learn</code> · <code>YOLO</code> · <code>CNNs</code> · <code>RNNs / LSTMs</code></td>
+    </tr>
+    <tr>
+      <td><strong>LLMs &amp; Agents</strong></td>
+      <td><code>LangChain</code> · <code>LangGraph</code> · <code>Ollama</code> · <code>OpenAI</code> · <code>Claude</code> · <code>Groq</code> · <code>Hugging Face</code> · <code>Whisper</code></td>
+    </tr>
+    <tr>
+      <td><strong>RAG &amp; Retrieval</strong></td>
+      <td><code>ChromaDB</code> · <code>FAISS</code> · <code>Embeddings</code> · <code>RAG</code> · <code>Evaluation</code></td>
+    </tr>
+    <tr>
+      <td><strong>Backend &amp; Apps</strong></td>
+      <td><code>FastAPI</code> · <code>Streamlit</code> · <code>Next.js</code> · <code>React</code> · <code>Tauri</code> · <code>Ratatui</code> · <code>Flutter</code></td>
+    </tr>
+    <tr>
+      <td><strong>DevOps &amp; Tools</strong></td>
+      <td><code>Docker</code> · <code>Git</code> · <code>GitHub Actions</code> · <code>Linux (Arch)</code> · <code>Vercel</code> · <code>HF Spaces</code></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## 📊 Engineering Analytics & Telemetry
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="52%" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=itxmjr&show_icons=true&hide_rank=true&title_color=10B981&icon_color=10B981&text_color=E2E8F0&bg_color=0D1117&border_color=30363D&border_radius=8&cache_seconds=1800">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=itxmjr&show_icons=true&hide_rank=true&title_color=059669&icon_color=059669&text_color=334155&bg_color=FFFFFF&border_color=E2E8F0&border_radius=8&cache_seconds=1800">
+        <img src="https://github-readme-stats.vercel.app/api?username=itxmjr&show_icons=true&hide_rank=true&title_color=059669&icon_color=059669&text_color=334155&bg_color=FFFFFF&border_color=E2E8F0&border_radius=8&cache_seconds=1800" height="185" alt="GitHub Stats" />
+      </picture>
+    </td>
+    <td align="center" width="48%" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=itxmjr&layout=compact&langs_count=8&title_color=10B981&text_color=E2E8F0&bg_color=0D1117&border_color=30363D&border_radius=8&cache_seconds=1800">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=itxmjr&layout=compact&langs_count=8&title_color=059669&text_color=334155&bg_color=FFFFFF&border_color=E2E8F0&border_radius=8&cache_seconds=1800">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itxmjr&layout=compact&langs_count=8&title_color=059669&text_color=334155&bg_color=FFFFFF&border_color=E2E8F0&border_radius=8&cache_seconds=1800" height="185" alt="Most Used Languages" />
+      </picture>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=itxmjr&background=0D1117&border=30363D&stroke=30363D&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=F0F6FC&currStreakLabel=8B949E&sideLabels=8B949E&dates=6E7681&border_radius=8">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=itxmjr&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8">
+  <img src="https://streak-stats.demolab.com/?user=itxmjr&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8" width="80%" alt="Contribution Streak" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=itxmjr&bg_color=0D1117&color=F0F6FC&line=10B981&point=10B981&area=true&area_color=064E3B&hide_border=true&custom_title=Engineering%20Contribution%20Activity">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=itxmjr&bg_color=FFFFFF&color=0F172A&line=10B981&point=10B981&area=true&area_color=D1FAE5&hide_border=true&custom_title=Engineering%20Contribution%20Activity">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=itxmjr&bg_color=FFFFFF&color=0F172A&line=10B981&point=10B981&area=true&area_color=D1FAE5&hide_border=true&custom_title=Engineering%20Contribution%20Activity" width="100%" alt="Contribution Activity Graph" />
+</picture>
+
+</div>
+
+---
+
+## 🏙️ 3D Contribution Skyline
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itxmjr/itxmjr/main/profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itxmjr/itxmjr/main/profile-3d-contrib/profile-green-animate.svg" />
+    <img src="https://raw.githubusercontent.com/itxmjr/itxmjr/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D Contribution Skyline" />
+  </picture>
+</p>
+
+---
+
 ## 🤝 Let’s Connect
 
-If you’re working on:
-
-- LLM systems (RAG, agents, evaluation, optimization)  
-- GenAI products & tooling  
-- Applied ML in education, productivity, or developer tools  
-
-I’d love to connect or collaborate.
+If you’re working on LLM systems (RAG, agents, evaluation), GenAI products and tooling, or developer tools for Linux, I’d love to connect or collaborate.
 
 <p align="center">
   <a href="mailto:itxmjr@gmail.com">
