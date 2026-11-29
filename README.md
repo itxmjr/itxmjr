@@ -34,8 +34,6 @@
 
 ## 🧑‍💻 About Me
 
-<p align="center"><strong>Applied AI Engineer</strong> and <strong>Co-Founder &amp; CEO of InferaCode</strong>, taking ideas from <strong>paper → prototype → real, usable tools</strong>.</p>
-
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
