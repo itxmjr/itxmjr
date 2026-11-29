@@ -12,23 +12,30 @@
   </a>
 </p>
 
+<br/>
+
 <p align="center">
-  <a href="mailto:itxmjr@gmail.com">Email</a> •
-  <a href="https://linkedin.com/in/itxmjr">LinkedIn</a> •
-  <a href="https://github.com/itxmjr">GitHub</a> •
-  <a href="https://mjawad.tech">Portfolio</a>
+  <a href="mailto:itxmjr@gmail.com">
+    <img src="https://img.shields.io/badge/Email-itxmjr-EA4335?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://linkedin.com/in/itxmjr">
+    <img src="https://img.shields.io/badge/LinkedIn-itxmjr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/itxmjr">
+    <img src="https://img.shields.io/badge/GitHub-itxmjr-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://mjawad.tech">
+    <img src="https://img.shields.io/badge/Portfolio-mjawad.tech-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio" />
+  </a>
 </p>
+
+<br/>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=itxmjr&color=blueviolet&style=flat-square" alt="profile views" />
-</p>
-
-<p>
-  <a href="#-about-me">About</a> &nbsp;&middot;&nbsp;
-  <a href="#-featured-projects">Projects</a> &nbsp;&middot;&nbsp;
-  <a href="#%EF%B8%8F-technical-ecosystem">Tech Ecosystem</a> &nbsp;&middot;&nbsp;
-  <a href="#-engineering-analytics--telemetry">Analytics</a> &nbsp;&middot;&nbsp;
-  <a href="#%EF%B8%8F-3d-contribution-skyline">3D Skyline</a>
 </p>
 
 </div>
@@ -39,15 +46,15 @@
 
 I'm Jawad, an **Applied AI Engineer** and CS student who likes taking ideas from **paper → prototype → real, usable tools**: LLMs, RAG pipelines and agents that actually help people, not just live in notebooks.
 
-- 🎓 **CS @ University of Central Punjab**, CGPA **3.77 / 4.0**
+- 🎓 **CS @ University of Central Punjab**, CGPA **3.80 / 4.0**
 - 💼 **AI/ML Intern** at DeveloperHub Corporation® and CodeAlpha: LLM automation, chatbots, computer vision and applied ML
-- 🏆 Winner of the **Riphah RC3 Speed Programming Competition**
+- 🏆 **Riphah RC3**: Winner of the **Speed Programming Competition** and **2nd place in Mobile App Development**
 - 🦀 I also build fast **Rust terminal tools** for Linux, published on crates.io
 - 🔭 Currently exploring Transformer internals, retrieval strategies for long-context RAG and robust tool-using agents
 
 ---
 
-## 🚀 Featured Projects
+## ⚡ Products I've Built
 
 <table>
   <tr>
@@ -178,14 +185,6 @@ I'm Jawad, an **Applied AI Engineer** and CS student who likes taking ideas from
   <img src="https://streak-stats.demolab.com/?user=itxmjr&background=FFFFFF&border=E2E8F0&stroke=E2E8F0&ring=10B981&fire=F59E0B&currStreakNum=10B981&sideNums=0F172A&currStreakLabel=475569&sideLabels=475569&dates=64748B&border_radius=8" width="80%" alt="Contribution Streak" />
 </picture>
 
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=itxmjr&bg_color=0D1117&color=F0F6FC&line=10B981&point=10B981&area=true&area_color=064E3B&hide_border=true&custom_title=Engineering%20Contribution%20Activity">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=itxmjr&bg_color=FFFFFF&color=0F172A&line=10B981&point=10B981&area=true&area_color=D1FAE5&hide_border=true&custom_title=Engineering%20Contribution%20Activity">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=itxmjr&bg_color=FFFFFF&color=0F172A&line=10B981&point=10B981&area=true&area_color=D1FAE5&hide_border=true&custom_title=Engineering%20Contribution%20Activity" width="100%" alt="Contribution Activity Graph" />
-</picture>
-
 </div>
 
 ---
@@ -198,22 +197,4 @@ I'm Jawad, an **Applied AI Engineer** and CS student who likes taking ideas from
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itxmjr/itxmjr/main/profile-3d-contrib/profile-green-animate.svg" />
     <img src="https://raw.githubusercontent.com/itxmjr/itxmjr/main/profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D Contribution Skyline" />
   </picture>
-</p>
-
----
-
-## 🤝 Let’s Connect
-
-If you’re working on LLM systems (RAG, agents, evaluation), GenAI products and tooling, or developer tools for Linux, I’d love to connect or collaborate.
-
-<p align="center">
-  <a href="mailto:itxmjr@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/itxmjr">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/itxmjr">
-    <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
-  </a>
 </p>
