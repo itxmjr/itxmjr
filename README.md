@@ -7,29 +7,19 @@
 <h1>M Jawad ur Rehman</h1>
 
 <p align="center">
-  <a href="https://github.com/itxmjr">
-    <img src="https://raw.githubusercontent.com/itxmjr/itxmjr/main/assets/typing-gradient.svg" alt="Applied AI Engineer · LLMs, RAG &amp; AI Agents" />
-  </a>
+  <a href="https://github.com/itxmjr"><img src="https://raw.githubusercontent.com/itxmjr/itxmjr/main/assets/typing-gradient.svg" alt="Applied AI Engineer · LLMs, RAG &amp; AI Agents" /></a>
 </p>
 
 <br/>
 
 <p align="center">
-  <a href="mailto:itxmjr@gmail.com">
-    <img src="https://img.shields.io/badge/Email-itxmjr-EA4335?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" />
-  </a>
+  <a href="mailto:itxmjr@gmail.com"><img src="https://img.shields.io/badge/Email-itxmjr-EA4335?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email" /></a>
   &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/itxmjr">
-    <img src="https://img.shields.io/badge/LinkedIn-itxmjr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" />
-  </a>
+  <a href="https://linkedin.com/in/itxmjr"><img src="https://img.shields.io/badge/LinkedIn-itxmjr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/itxmjr">
-    <img src="https://img.shields.io/badge/GitHub-itxmjr-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
-  </a>
+  <a href="https://github.com/itxmjr"><img src="https://img.shields.io/badge/GitHub-itxmjr-181717?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
   &nbsp;&nbsp;
-  <a href="https://mjawad.tech">
-    <img src="https://img.shields.io/badge/Portfolio-mjawad.tech-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio" />
-  </a>
+  <a href="https://mjawad.tech"><img src="https://img.shields.io/badge/Portfolio-mjawad.tech-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio" /></a>
 </p>
 
 <br/>
@@ -42,15 +32,36 @@
 
 ---
 
-## 👋 About Me
+## 🧑‍💻 About Me
 
-I'm Jawad, an **Applied AI Engineer** and CS student who likes taking ideas from **paper → prototype → real, usable tools**: LLMs, RAG pipelines and agents that actually help people, not just live in notebooks.
+<p align="center"><strong>Applied AI Engineer</strong> and <strong>Co-Founder &amp; CEO of InferaCode</strong>, taking ideas from <strong>paper → prototype → real, usable tools</strong>.</p>
 
-- 🎓 **CS @ University of Central Punjab**, CGPA **3.80 / 4.0**
-- 💼 **AI/ML Intern** at DeveloperHub Corporation® and CodeAlpha: LLM automation, chatbots, computer vision and applied ML
-- 🏆 **Riphah RC3**: Winner of the **Speed Programming Competition** and **2nd place in Mobile App Development**
-- 🦀 I also build fast **Rust terminal tools** for Linux, published on crates.io
-- 🔭 Currently exploring Transformer internals, retrieval strategies for long-context RAG and robust tool-using agents
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:EC4899&height=3" width="100%" alt="" />
+      <h3>🚀 Ventures</h3>
+      <p><strong>Co-Founder &amp; CEO</strong><br/><a href="https://inferacode.com">InferaCode</a><br/>Also building a startup in stealth</p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:0EA5E9&height=3" width="100%" alt="" />
+      <h3>💼 Experience</h3>
+      <p><strong>Applied AI Engineer</strong><br/><strong>Associate Software Engineer</strong><br/><sub>Previously AI/ML intern at DeveloperHub &amp; CodeAlpha</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:10B981,100:06B6D4&height=3" width="100%" alt="" />
+      <h3>🎓 Education</h3>
+      <p><strong>Computer Science</strong><br/>University of Central Punjab<br/>CGPA <strong>3.80 / 4.0</strong></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,100:EC4899&height=3" width="100%" alt="" />
+      <h3>🏆 Achievements</h3>
+      <p><strong>Riphah RC3</strong><br/>🥇 1st · Speed Programming<br/>🥈 2nd · Mobile App Development</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -60,41 +71,41 @@ I'm Jawad, an **Applied AI Engineer** and CS student who likes taking ideas from
   <tr>
     <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F97316,100:EC4899&height=3" width="100%" alt="" />
-      <h3>📦 <a href="https://github.com/itxmjr/LazyPkg">LazyPkg</a></h3>
+      <h3>📦 LazyPkg</h3>
       <p>
         A lazygit-style terminal UI that shows every globally installed CLI tool across <strong>cargo, npm, pnpm, pip, pipx, uv, pacman, AUR, apt, dnf, Homebrew</strong> and <strong>gem</strong> in one place. Find where a tool came from, read its cheatsheet, and export your whole toolchain to restore it on a new machine.
       </p>
       <p><code>Rust</code> · <code>Ratatui</code> · <code>TOML</code></p>
-      <p><a href="https://github.com/itxmjr/LazyPkg">Repo</a> · <a href="https://crates.io/crates/lazypkg">crates.io</a></p>
+      <p><a href="https://github.com/itxmjr/LazyPkg"><img src="https://img.shields.io/badge/Repo-24292F?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a> &nbsp; <a href="https://crates.io/crates/lazypkg"><img src="https://img.shields.io/badge/crates.io-24292F?style=flat-square&logo=rust&logoColor=white" alt="crates.io" /></a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6366F1,100:0EA5E9&height=3" width="100%" alt="" />
-      <h3>🧠 <a href="https://github.com/itxmjr/MiniLM">MiniLM</a></h3>
+      <h3>🧠 MiniLM</h3>
       <p>
         A <strong>GPT-style large language model built from scratch</strong> in PyTorch. Step by step from Byte Pair Encoding and data loading to causal and multi-head self-attention, Transformer blocks, pretraining and text generation.
       </p>
       <p><code>PyTorch</code> · <code>Python</code> · <code>Jupyter</code></p>
-      <p><a href="https://github.com/itxmjr/MiniLM">Repo</a></p>
+      <p><a href="https://github.com/itxmjr/MiniLM"><img src="https://img.shields.io/badge/Repo-24292F?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:10B981,100:06B6D4&height=3" width="100%" alt="" />
-      <h3>🏥 <a href="https://github.com/itxmjr/MediCare-AI">MediCare AI</a></h3>
+      <h3>🏥 MediCare AI</h3>
       <p>
         <strong>Autonomous clinical intelligence</strong>: an AI assistant that helps with clinical decision support, served through a FastAPI backend with a web interface and deployed as a Docker app on Hugging Face Spaces.
       </p>
       <p><code>Python</code> · <code>FastAPI</code> · <code>LLMs</code> · <code>Docker</code></p>
-      <p><a href="https://github.com/itxmjr/MediCare-AI">Repo</a> · <a href="https://itxmjr-medicare-ai.hf.space">Live Demo</a></p>
+      <p><a href="https://github.com/itxmjr/MediCare-AI"><img src="https://img.shields.io/badge/Repo-24292F?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a> &nbsp; <a href="https://itxmjr-medicare-ai.hf.space"><img src="https://img.shields.io/badge/Live_Demo-24292F?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a></p>
     </td>
     <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,100:EF4444&height=3" width="100%" alt="" />
-      <h3>🎯 <a href="https://github.com/itxmjr/TrackLive">TrackLive</a></h3>
+      <h3>🎯 TrackLive</h3>
       <p>
         <strong>Real-time object detection and multi-object tracking</strong> from a webcam or video. Detection with YOLO and Faster R-CNN, with persistent IDs from SORT and Deep SORT.
       </p>
       <p><code>YOLO</code> · <code>Faster R-CNN</code> · <code>Deep SORT</code> · <code>TypeScript</code></p>
-      <p><a href="https://github.com/itxmjr/TrackLive">Repo</a> · <a href="https://tracklive.vercel.app">Live Demo</a></p>
+      <p><a href="https://github.com/itxmjr/TrackLive"><img src="https://img.shields.io/badge/Repo-24292F?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a> &nbsp; <a href="https://tracklive.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-24292F?style=flat-square&logo=googlechrome&logoColor=white" alt="Live Demo" /></a></p>
     </td>
   </tr>
 </table>
@@ -103,15 +114,15 @@ I'm Jawad, an **Applied AI Engineer** and CS student who likes taking ideas from
 
 | AI & ML | Tools & Apps |
 | :-- | :-- |
-| [LocalLang](https://github.com/itxmjr/LocalLang): offline chatbot on local LLMs (Ollama + Phi) | [LazyDot](https://github.com/itxmjr/LazyDot): lazygit-style TUI for dotfiles, GNU Stow compatible |
-| [AskFAQ](https://github.com/itxmjr/AskFAQ): NLP FAQ chatbot with similarity matching | [Voix](https://github.com/itxmjr/Voix): Wayland-native speech-to-text with Whisper |
-| [CareChat](https://github.com/itxmjr/CareChat): LLM assistant for safe symptom and medicine Q&A | [SelfHeal](https://github.com/itxmjr/SelfHeal): AI life orchestrator with dynamic scheduling |
-| [MyMusicGen](https://github.com/itxmjr/MyMusicGen): LSTM that composes original MIDI music | [TechFeed](https://github.com/itxmjr/TechFeed): ranked AI news and dev deals delivered to Discord |
-| [Language-Translator](https://github.com/itxmjr/Language-Translator): translator app with text-to-speech | [ypt](https://github.com/itxmjr/ypt): Cisco Packet Tracer installer for any Linux distro |
-| [Heartistics](https://github.com/itxmjr/Heartistics): heart disease risk classification | [portfolio](https://github.com/itxmjr/portfolio): my site at [mjawad.tech](https://mjawad.tech) |
-| [Stock-Price-Forecast](https://github.com/itxmjr/Stock-Price-Forecast): stock price regression | [dotfiles](https://github.com/itxmjr/dotfiles): my Arch Linux + KDE setup |
+| **LocalLang** [↗](https://github.com/itxmjr/LocalLang) · offline chatbot on local LLMs (Ollama + Phi) | **LazyDot** [↗](https://github.com/itxmjr/LazyDot) · lazygit-style TUI for dotfiles, GNU Stow compatible |
+| **AskFAQ** [↗](https://github.com/itxmjr/AskFAQ) · NLP FAQ chatbot with similarity matching | **Voix** [↗](https://github.com/itxmjr/Voix) · Wayland-native speech-to-text with Whisper |
+| **CareChat** [↗](https://github.com/itxmjr/CareChat) · LLM assistant for safe symptom and medicine Q&A | **SelfHeal** [↗](https://github.com/itxmjr/SelfHeal) · AI life orchestrator with dynamic scheduling |
+| **MyMusicGen** [↗](https://github.com/itxmjr/MyMusicGen) · LSTM that composes original MIDI music | **TechFeed** [↗](https://github.com/itxmjr/TechFeed) · ranked AI news and dev deals delivered to Discord |
+| **Language-Translator** [↗](https://github.com/itxmjr/Language-Translator) · translator app with text-to-speech | **ypt** [↗](https://github.com/itxmjr/ypt) · Cisco Packet Tracer installer for any Linux distro |
+| **Heartistics** [↗](https://github.com/itxmjr/Heartistics) · heart disease risk classification | **portfolio** [↗](https://github.com/itxmjr/portfolio) · my site at mjawad.tech |
+| **Stock-Price-Forecast** [↗](https://github.com/itxmjr/Stock-Price-Forecast) · stock price regression | **dotfiles** [↗](https://github.com/itxmjr/dotfiles) · my Arch Linux + KDE setup |
 
-**Problem solving:** [LeetCode](https://github.com/itxmjr/LeetCode) · [CodeForces](https://github.com/itxmjr/CodeForces) · [CSES](https://github.com/itxmjr/CSES) · [NeetCode](https://github.com/itxmjr/NeetCode)
+**Problem solving:** **LeetCode** [↗](https://github.com/itxmjr/LeetCode) · **CodeForces** [↗](https://github.com/itxmjr/CodeForces) · **CSES** [↗](https://github.com/itxmjr/CSES) · **NeetCode** [↗](https://github.com/itxmjr/NeetCode)
 
 ---
 
