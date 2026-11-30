@@ -7,17 +7,17 @@
 
     <defs>
       <linearGradient id="agenticMotionGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="#10B981">
-          <animate attributeName="stop-color" values="#10B981; #06B6D4; #6366F1; #EC4899; #10B981" dur="6s" repeatCount="indefinite" />
+        <stop offset="0%" stop-color="#6D28D9">
+          <animate attributeName="stop-color" values="#6D28D9; #8B5CF6; #A855F7; #D946EF; #6D28D9" dur="6s" repeatCount="indefinite" />
         </stop>
-        <stop offset="33%" stop-color="#06B6D4">
-          <animate attributeName="stop-color" values="#06B6D4; #6366F1; #EC4899; #10B981; #06B6D4" dur="6s" repeatCount="indefinite" />
+        <stop offset="33%" stop-color="#8B5CF6">
+          <animate attributeName="stop-color" values="#8B5CF6; #A855F7; #D946EF; #6D28D9; #8B5CF6" dur="6s" repeatCount="indefinite" />
         </stop>
-        <stop offset="66%" stop-color="#6366F1">
-          <animate attributeName="stop-color" values="#6366F1; #EC4899; #10B981; #06B6D4; #6366F1" dur="6s" repeatCount="indefinite" />
+        <stop offset="66%" stop-color="#A855F7">
+          <animate attributeName="stop-color" values="#A855F7; #D946EF; #6D28D9; #8B5CF6; #A855F7" dur="6s" repeatCount="indefinite" />
         </stop>
-        <stop offset="100%" stop-color="#EC4899">
-          <animate attributeName="stop-color" values="#EC4899; #10B981; #06B6D4; #6366F1; #EC4899" dur="6s" repeatCount="indefinite" />
+        <stop offset="100%" stop-color="#D946EF">
+          <animate attributeName="stop-color" values="#D946EF; #6D28D9; #8B5CF6; #A855F7; #D946EF" dur="6s" repeatCount="indefinite" />
         </stop>
       </linearGradient>
     </defs>

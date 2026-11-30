@@ -11,6 +11,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/3d-contrib.yml"
+      - ".github/3d-contrib-purple.json"
 
 permissions:
   contents: write
@@ -30,6 +31,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+
+      - name: Generate purple-themed 3D Chart
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/3d-contrib-purple.json
 
       - name: Commit & Push 3D Chart
         run: |
