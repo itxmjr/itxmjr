@@ -24,7 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 RAW_PREFIX = "https://raw.githubusercontent.com/itxmjr/itxmjr/main/"
-WATCH = [README, ROOT / "assets", ROOT / "profile-3d-contrib"]
+WATCH = [README, ROOT / "assets", ROOT / "3d"]
 
 state = {"version": 0, "html": "", "stamp": None}
 lock = threading.Lock()

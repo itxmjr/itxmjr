@@ -17,8 +17,9 @@ from fontTools.ttLib import TTFont
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
-SANS_FILE = "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf"  # Inter-based, variable
-MONO_FILE = "/usr/share/fonts/TTF/JetBrainsMonoNerdFont-Medium.ttf"
+FONTS = Path(__file__).resolve().parent / "fonts"  # OFL fonts, subset to Latin (licenses alongside)
+SANS_FILE = str(FONTS / "AdwaitaSans-subset.ttf")  # Inter-based, variable
+MONO_FILE = str(FONTS / "JetBrainsMono-Medium-subset.ttf")
 
 # ───────────────────────────── CONTENT ─────────────────────────────
 NAME = "M Jawad ur Rehman"
@@ -37,7 +38,7 @@ ABOUT = [
     ("Achievements", "Riphah RC3 competition: 1st place in Speed Programming and 2nd place in Mobile App Development.",
      ["1st Speed Programming", "2nd App Dev"]),
 ]
-ABOUT_CORE = ("APPLIED AI", "& FOUNDER")
+ABOUT_CORE = ("ABOUT", "WHO I AM")
 
 PRODUCTS = [
     ("LazyPkg", "A lazygit-style TUI that lists every globally installed CLI tool across cargo, npm, pip, pacman, AUR, Homebrew and more, and exports your toolchain.",
@@ -48,6 +49,33 @@ PRODUCTS = [
      ["FastAPI", "LLMs", "Docker"]),
     ("TrackLive", "Real-time object detection and multi-object tracking from a webcam or video: YOLO and Faster R-CNN, with persistent IDs from Deep SORT.",
      ["YOLO", "Faster R-CNN", "Deep SORT"]),
+]
+
+# Repo cards for "More Public Work": (name, category, description, tags, language). Each card is its own
+# SVG so the README can wrap it in a link. Order = README order (left/right alternate).
+WORK = [
+    ("LocalLang", "AI · ML", "Privacy-first chatbot that runs fully offline on local LLMs through LangChain and Ollama.", ["LangChain", "Ollama", "FastAPI"], "Python"),
+    ("LazyDot", "TOOLS", "A lazygit-style TUI for dotfiles: discover, adopt, symlink and restore configs. GNU Stow compatible.", ["Rust", "Ratatui", "Stow"], "Rust"),
+    ("AskFAQ", "AI · ML", "FAQ chatbot that returns the closest answer using NLP preprocessing and similarity matching.", ["Next.js", "FastAPI", "TF-IDF"], "TypeScript"),
+    ("Voix", "TOOLS", "Wayland-native speech-to-text for Linux: speak, and it types into any app, locally with Whisper.", ["Rust", "whisper.cpp", "Wayland"], "Rust"),
+    ("CareChat", "AI · ML", "LLM-powered assistant for symptom and medicine questions with safe, non-diagnostic answers.", ["Python", "LLMs"], "Python"),
+    ("SelfHeal", "TOOLS", "AI life orchestrator that interviews you, builds a life model and schedules your day around it.", ["Python", "Claude", "Ollama"], "Python"),
+    ("MyMusicGen", "AI · ML", "LSTM model that learns note patterns from MIDI files and generates original music.", ["PyTorch", "LSTM", "Next.js"], "TypeScript"),
+    ("TechFeed", "TOOLS", "Ranked AI news and developer deals, delivered straight to Discord.", ["Python", "Discord"], "Python"),
+    ("Language-Translator", "AI · ML", "Translator for multiple languages with copy and text-to-speech, behind a clean web UI.", ["Next.js", "FastAPI", "TTS"], "TypeScript"),
+    ("ypt", "TOOLS", "Cisco Packet Tracer installer that works on any Linux distro.", ["Python", "Linux"], "Python"),
+    ("Heartistics", "AI · ML", "Heart disease risk classification on the UCI dataset with Logistic Regression and Decision Trees.", ["scikit-learn", "EDA"], "Python"),
+    ("portfolio", "WEB", "My site at mjawad.tech: interactive terminal UI, radar skills chart and an architecture showcase.", ["Next.js", "TypeScript"], "TypeScript"),
+    ("Stock-Price-Forecast", "AI · ML", "Stock closing price prediction from Yahoo Finance data with regression models.", ["Python", "yfinance", "Regression"], "Python"),
+    ("dotfiles", "SETUP", "My Arch Linux setup: zsh, Neovim, kitty and KDE Plasma on btrfs + snapper, managed with GNU Stow.", ["Arch", "Stow", "zsh"], "Shell"),
+]
+
+# Problem-solving tiles: (platform, focus line, language)
+CP = [
+    ("LeetCode", "DSA & interview problems", "C++"),
+    ("Codeforces", "Competitive programming", "C++"),
+    ("CSES", "Classic problem set", "C++"),
+    ("NeetCode", "Interview patterns", "C++ · Python"),
 ]
 
 # ───────────────────────────── PALETTE ─────────────────────────────
@@ -128,7 +156,7 @@ def _arc(r, deg_from, deg_to):
 
 # ───────────────────────────── NAME CARD ───────────────────────────
 def hero():
-    W, H = 1200, 296
+    W, H = 1200, 260
     photo = base64.b64encode((ASSETS / "mjr-cutout.webp").read_bytes()).decode()
     o = [f"""<defs>
   <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="{BG0}"/><stop offset="100%" stop-color="{BG1}"/></linearGradient>
@@ -138,17 +166,15 @@ def hero():
   <radialGradient id="ambientR" cx="86%" cy="50%" r="30%"><stop offset="0%" stop-color="{DEEP}" stop-opacity="0.14"/><stop offset="100%" stop-color="{DEEP}" stop-opacity="0"/></radialGradient>
   <radialGradient id="disc" cx="50%" cy="35%" r="65%"><stop offset="0%" stop-color="#5b21b6"/><stop offset="70%" stop-color="#2e1065"/><stop offset="100%" stop-color="#1a0f33"/></radialGradient>
   <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.8" fill="#fff" fill-opacity="0.06"/></pattern>
-  <clipPath id="heroClip"><rect x="1" y="1" width="1198" height="294" rx="20"/></clipPath>
+  <clipPath id="heroClip"><rect x="1" y="1" width="1198" height="258" rx="20"/></clipPath>
   <clipPath id="photoClip"><circle cx="0" cy="0" r="78"/><rect x="-62" y="-140" width="124" height="140"/></clipPath>
   <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <style>
-  .dot {{ animation: pulse 2.6s ease-in-out infinite; }}
   .pg1 {{ opacity: 0; animation: hp 10s ease-in-out 0s infinite; }}
   .pg2 {{ opacity: 0; animation: hp 10s ease-in-out 2.5s infinite; }}
   .pg3 {{ opacity: 0; animation: hp 10s ease-in-out 5s infinite; }}
   .pg4 {{ opacity: 0; animation: hp 10s ease-in-out 7.5s infinite; }}
-  @keyframes pulse {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.35; }} }}
   @keyframes hp {{ 0%, 100% {{ opacity: 0; }} 8%, 22% {{ opacity: 0.9; }} 30% {{ opacity: 0; }} }}
 </style>
 <g clip-path="url(#heroClip)">
@@ -157,22 +183,30 @@ def hero():
   <rect width="{W}" height="{H}" fill="url(#ambient)"/>
   <rect width="{W}" height="{H}" fill="url(#ambientR)"/>"""]
 
-    sw = SANS_MED.width(STATUS, 14.5)
-    o.append(f'  <rect x="64" y="45" width="{sw + 44:.0f}" height="30" rx="15" fill="#140f22" stroke="{STROKE}"/>')
-    o.append(f'  <circle cx="79" cy="60" r="3.5" fill="{ACCENT}" class="dot"/>')
-    o.append("  " + SANS_MED.text(STATUS, 14.5, 92, 65, ACCENT_HI))
-    o.append("  " + SANS_BOLD.text(NAME, 62, 62, 152, "url(#titleGrad)", ls=-0.6))
-    o.append("  " + SANS.text(BIO, 19, 64, 190, MUTED))
+    o.append("  " + SANS_BOLD.text(NAME, 62, 62, 104, "url(#titleGrad)", ls=-0.6))
+    o.append("  " + SANS.text(BIO, 19, 64, 142, MUTED))
     x = 64
     for i, p in enumerate(PILLS, 1):
         w = MONO.width(p, 14) + 36
-        o.append(f'  <rect x="{x}" y="214" width="{w:.0f}" height="34" rx="9" fill="#140f22" stroke="{STROKE}"/>')
-        o.append(f'  <rect x="{x}" y="214" width="{w:.0f}" height="34" rx="9" fill="{DEEP}" fill-opacity="0.08" stroke="{ACCENT}" stroke-width="1.2" class="pg{i}"/>')
-        o.append("  " + MONO.text(p, 14, x + w / 2, 236, "#ddd6fe", anchor="middle"))
+        o.append(f'  <rect x="{x}" y="170" width="{w:.0f}" height="34" rx="9" fill="#140f22" stroke="{STROKE}"/>')
+        o.append(f'  <rect x="{x}" y="170" width="{w:.0f}" height="34" rx="9" fill="{DEEP}" fill-opacity="0.08" stroke="{ACCENT}" stroke-width="1.2" class="pg{i}"/>')
+        o.append("  " + MONO.text(p, 14, x + w / 2, 192, "#ddd6fe", anchor="middle"))
         x += w + 12
+    # role tag: plain rectangle with an accent edge, on the same row as the pills
+    role, sep, org = STATUS.partition(" · ")
+    rw, sw, ow = SANS_SEMI.width(role, 14), SANS_SEMI.width("  ·  ", 14), SANS_SEMI.width(org, 14)
+    tx = x + 14
+    tw = 18 + rw + sw + ow + 16
+    assert tx + tw < 900, "role tag collides with the photo; shorten STATUS or PILLS"
+    o.append(f'  <line x1="{x + 2}" y1="176" x2="{x + 2}" y2="198" stroke="{STROKE}"/>')
+    o.append(f'  <rect x="{tx}" y="170" width="{tw:.0f}" height="34" rx="4" fill="{DEEP}" fill-opacity="0.14" stroke="{ACCENT}" stroke-opacity="0.45"/>')
+    o.append(f'  <rect x="{tx}" y="170" width="3" height="34" fill="{ACCENT}"/>')
+    o.append("  " + SANS_SEMI.text(role, 14, tx + 18, 192, ACCENT_HI))
+    o.append("  " + SANS_SEMI.text("  ·  ", 14, tx + 18 + rw, 192, DIM))
+    o.append("  " + SANS_SEMI.text(org, 14, tx + 18 + rw + sw, 192, "#ffffff"))
 
     ring = f'stroke="{ACCENT}" stroke-opacity="0.7" stroke-width="1.4"'
-    o.append(f"""  <g transform="translate(1036 150)">
+    o.append(f"""  <g transform="translate(1036 130)">
     <circle r="112" stroke="#211a33"/>
     <circle r="112" stroke="{ACCENT}" stroke-opacity="0.55" stroke-width="1.3" stroke-dasharray="52 652" stroke-linecap="round">
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
@@ -192,7 +226,7 @@ def hero():
     {MONO.text(MONOGRAM, 13, 0, 83, "#ffffff", anchor="middle", ls=2.5)}
   </g>
 </g>
-<rect x="1" y="1" width="1198" height="294" rx="20" stroke="#211a33" stroke-width="1.2"/>
+<rect x="1" y="1" width="1198" height="258" rx="20" stroke="#211a33" stroke-width="1.2"/>
 <line x1="80" y1="1.2" x2="1120" y2="1.2" stroke="url(#topHi)" stroke-width="1.2"/>""")
     return svg(W, H, "\n".join(o))
 
@@ -277,15 +311,14 @@ def products_hub():
             pts = [(x if sx == 1 else HUB_W - x, y if sy == 1 else HUB_H - y) for x, y in lane]
             d = "M " + " L ".join(f"{x:g} {y:g}" for x, y in pts)
             ex, ey = pts[-1]
-            dur = 2.8 if li == 0 else 3.4
+            dur = 6.5 if li == 0 else 7.5  # slow, calm glide
             o.append(f'<path d="{d}" stroke="{TRACK}" stroke-width="2" stroke-linejoin="round"/>')
-            o.append(f'<path d="{d}" stroke="{DEEP}" stroke-opacity="0.75" stroke-width="1.2" stroke-dasharray="2 7" stroke-linejoin="round">'
-                     f'<animate attributeName="stroke-dashoffset" from="9" to="0" dur="0.6s" repeatCount="indefinite"/></path>')
-            for k in range(2):
-                b = f"{q * 0.35 + k * dur / 2:.2f}s"
-                o.append(f'<rect x="-4" y="-1.6" width="8" height="3.2" rx="1.2" fill="#ede9fe" filter="url(#glow)" opacity="0">'
-                         f'<animateMotion path="{d}" dur="{dur}s" begin="{b}" repeatCount="indefinite" rotate="auto"/>'
-                         f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="{dur}s" begin="{b}" repeatCount="indefinite"/></rect>')
+            o.append(f'<path d="{d}" stroke="{DEEP}" stroke-opacity="0.45" stroke-width="1" stroke-linejoin="round"/>')
+            # one small dot per lane, staggered so the lanes never pulse in sync
+            b = f"{(q * 0.9) % dur:.2f}s"
+            o.append(f'<circle r="2.2" fill="#ede9fe" filter="url(#glow)" opacity="0">'
+                     f'<animateMotion path="{d}" dur="{dur}s" begin="{b}" repeatCount="indefinite"/>'
+                     f'<animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.12;0.85;1" dur="{dur}s" begin="{b}" repeatCount="indefinite"/></circle>')
             o.append(f'<rect x="{ex - 3.5:g}" y="{ey - 3.5:g}" width="7" height="7" rx="1.5" fill="{SURF1}" stroke="{ACCENT}" stroke-width="1.4"/>')
             q += 1
 
@@ -317,8 +350,59 @@ def products_hub():
     return svg(HUB_W, HUB_H, "\n".join(o))
 
 
+# ───────────────────────────── SMALL CARDS ─────────────────────────
+LANG_COLORS = {"Python": "#3572A5", "Rust": "#dea584", "TypeScript": "#3178c6", "Shell": "#89e051",
+               "JavaScript": "#f1e05a", "C++": "#f34b7d", "Jupyter Notebook": "#DA5B0B"}
+# GitHub-native neutral palettes, so repo cards read like pinned repos instead of more purple.
+THEMES = {
+    "dark": {"border": "#3d444d", "name": "#f0f6fc", "text": "#9198a1", "icon": "#9198a1"},
+    "light": {"border": "#d1d9e0", "name": "#1f2328", "text": "#59636e", "icon": "#59636e"},
+}
+REPO_ICON = ("M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.25.25 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z")
+
+
+def work_card(name, cat, desc, tags, lang, theme):
+    t = THEMES[theme]
+    W, H = 600, 132
+    o = [f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" stroke="{t["border"]}" stroke-width="1.3"/>',
+         f'<path d="{REPO_ICON}" fill="{t["icon"]}" transform="translate(22 21) scale(1.05)"/>',
+         SANS_SEMI.text(name, 19, 48, 37, t["name"])]
+    cw = MONO.width(cat, 10, 1) + 20
+    o.append(f'<rect x="{W - 22 - cw:.1f}" y="21" width="{cw:.1f}" height="21" rx="10.5" stroke="{t["border"]}"/>')
+    o.append(MONO.text(cat, 10, W - 22 - cw / 2, 35.5, t["text"], anchor="middle", ls=1))
+    lines = SANS.wrap(desc, 15, W - 46)
+    assert len(lines) <= 2, f"{name}: description wraps to {len(lines)} lines"
+    for i, line in enumerate(lines):
+        o.append(SANS.text(line, 15, 23, 66 + i * 21, t["text"]))
+    o.append(f'<circle cx="29" cy="110" r="6" fill="{LANG_COLORS[lang]}"/>')
+    o.append(SANS.text(lang, 13.5, 42, 115, t["text"]))
+    extra = [tag for tag in tags if tag != lang]
+    if extra:
+        o.append(MONO.text("  ·  ".join(extra), 12, 42 + SANS.width(lang, 13.5) + 22, 115, t["text"]))
+    return svg(W, H, "\n".join(o))
+
+
+def cp_tile(name, focus, lang):
+    W, H = 300, 112
+    o = [f"""<defs><linearGradient id="s" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="{SURF0}"/><stop offset="100%" stop-color="{SURF1}"/></linearGradient></defs>
+<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" fill="url(#s)" stroke="{STROKE}" stroke-width="1.3"/>
+<rect x="1" y="20" width="3" height="{H - 40}" fill="{ACCENT}"/>""",
+         SANS_SEMI.text(name, 20, 22, 42, TEXT),
+         MONO.text("↗", 13, W - 20, 40, ACCENT, anchor="end"),
+         SANS.text(focus, 14, 22, 68, MUTED),
+         MONO.text(lang, 11.5, 22, 92, ACCENT, ls=0.6)]
+    return svg(W, H, "\n".join(o))
+
+
 def main():
     out = {"hero-card.svg": hero(), "about-hub.svg": about_hub(), "products-hub.svg": products_hub()}
+    for w in WORK:
+        for theme in THEMES:
+            out[f"work/{w[0].lower()}-{theme}.svg"] = work_card(*w, theme)
+    for c in CP:
+        out[f"cp/{c[0].lower()}.svg"] = cp_tile(*c)
+    (ASSETS / "work").mkdir(exist_ok=True)
+    (ASSETS / "cp").mkdir(exist_ok=True)
     for name, data in out.items():
         (ASSETS / name).write_text(data)
         print(f"wrote assets/{name}  ({len(data) // 1024} KB)")
